@@ -14,6 +14,7 @@ import {
 import { useCart } from '../context/CartContext';
 import { PACKAGING_TYPES } from '../data/brandData';
 import './Checkout.css';
+import googlePayQr from '../assets/google-pay-qr.jpeg';
 
 const BUSINESS_PHONE = '918397968430';
 const CONTACT_NUMBER = '+91 83979 68430';
@@ -433,7 +434,7 @@ Please confirm my order. Thank you!
                 </p>
 
                 <img
-                  src="/google-pay-qr.jpeg"
+                  src={googlePayQr}
                   alt="Google Pay QR Code"
                   style={{
                     width: '100%',
