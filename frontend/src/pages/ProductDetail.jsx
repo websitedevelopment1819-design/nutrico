@@ -27,9 +27,9 @@ export default function ProductDetail() {
     );
   }
 
-  const price      = product.prices[selectedPkg];
+  const price = product.prices[selectedPkg];
   const totalPrice = price * qty;
-  const pkg        = PACKAGING_TYPES[selectedPkg];
+  const pkg = PACKAGING_TYPES[selectedPkg];
 
   const handleAdd = () => {
     addToCart(product, selectedPkg, qty);

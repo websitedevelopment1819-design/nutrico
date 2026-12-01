@@ -6,14 +6,6 @@ import { PRODUCTS, COMBO_PACK } from '../data/brandData';
 import { useCart } from '../context/CartContext';
 import API_URL from '../services/api';
 import './Shop.css';
-.combo - pack - image {
-  width: 100 %;
-  max - width: 480px;
-  height: 380px;
-  object - fit: contain;
-  display: block;
-  margin: auto;
-}
 
 const FILTERS = ['All', 'Digestive', 'Fibre', 'Iron', 'Calcium'];
 
@@ -45,7 +37,9 @@ export default function Shop() {
         setError('');
       } catch (err) {
         console.error('Product loading error:', err);
-        setError('Unable to load products. Please check that the backend is running.');
+        setError(
+          'Unable to load products. Please check that the backend is running.'
+        );
       } finally {
         setLoading(false);
       }
