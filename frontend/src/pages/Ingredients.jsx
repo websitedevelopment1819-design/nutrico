@@ -1,4 +1,4 @@
-import { INGREDIENTS_GALLERY } from '../data/brandData';
+import { INGREDIENTS_GALLERY } from '../data/brandData.js';
 import './Ingredients.css';
 
 export default function Ingredients() {

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { ArrowLeft, ShoppingCart, Check, Minus, Plus } from 'lucide-react';
-import { PRODUCTS, PACKAGING_TYPES } from '../data/brandData';
+import { PRODUCTS, PACKAGING_TYPES } from '../data/brandData.js';
 import { useCart } from '../context/CartContext';
 import './ProductDetail.css';
 
@@ -27,9 +27,9 @@ export default function ProductDetail() {
     );
   }
 
-  const price      = product.prices[selectedPkg];
+  const price = product.prices[selectedPkg];
   const totalPrice = price * qty;
-  const pkg        = PACKAGING_TYPES[selectedPkg];
+  const pkg = PACKAGING_TYPES[selectedPkg];
 
   const handleAdd = () => {
     addToCart(product, selectedPkg, qty);

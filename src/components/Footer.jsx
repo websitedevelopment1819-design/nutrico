@@ -1,7 +1,7 @@
 
 import { Link } from 'react-router-dom';
 import { Leaf } from 'lucide-react';
-import { BRAND, PRODUCTS } from '../data/brandData';
+import { BRAND, PRODUCTS } from '../data/brandData.js';
 import './Footer.css';
 
 export default function Footer() {

@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ShoppingCart, Package, Gift } from 'lucide-react';
 import ProductCard from '../components/ProductCard';
-import { PRODUCTS, COMBO_PACK, PACKAGING_TYPES } from '../data/brandData';
+import { PRODUCTS, COMBO_PACK, PACKAGING_TYPES } from '../data/brandData.js';
 import { useCart } from '../context/CartContext';
 import './Shop.css';
 

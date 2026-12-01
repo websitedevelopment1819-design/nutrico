@@ -1,7 +1,7 @@
 import { X, Minus, Plus, ShoppingBag, Trash2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
-import { PACKAGING_TYPES } from '../data/brandData';
+import { PACKAGING_TYPES } from '../data/brandData.js';
 import './Cart.css';
 
 function pkgLabel(id) {

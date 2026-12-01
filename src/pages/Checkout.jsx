@@ -12,7 +12,7 @@ import {
 } from 'lucide-react';
 
 import { useCart } from '../context/CartContext';
-import { PACKAGING_TYPES } from '../data/brandData';
+import { PACKAGING_TYPES } from '../data/brandData.js';
 import './Checkout.css';
 import googlePayQr from '../assets/google-pay-qr.jpeg';
 

@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import ProductCard from '../components/ProductCard';
-import { PRODUCTS, VALUES, BRAND } from '../data/brandData';
+import { PRODUCTS, VALUES, BRAND } from '../data/brandData.js';
 import './Home.css';
 
 const INGREDIENTS_PREVIEW = [

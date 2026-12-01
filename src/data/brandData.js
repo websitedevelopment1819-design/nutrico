@@ -7,17 +7,16 @@ export const BRAND = {
   name: 'NUTRICO',
   tagline: 'Desi Ingredients. Modern Nutrition.',
   description:
-    'NUTRICO combines traditional Indian ingredients and modern nutritional convenience. Our goal is to make everyday wellness easier through thoughtfully formulated nutrition powders.',
-  instagram: 'https://www.instagram.com/nutrico.in',
+    'NUTRICO combines traditional Indian ingredients and modern nutritional convenience. Our goal is to make everyday wellness easier through thoughtfully formulated nutrition powders.'
 };
 
 // ── PACKAGING OPTIONS ──────────────────────────────────────
 // Each option is reused across products unless overridden.
 // `id` is used as the cart key suffix.
 export const PACKAGING_TYPES = {
-  sachet:  { id: 'sachet',  label: 'Trial Sachet', weight: '~8g', servings: '1 serving',  note: 'Try before you commit' },
+  sachet: { id: 'sachet', label: 'Trial Sachet', weight: '~8g', servings: '1 serving', note: 'Try before you commit' },
   pouch10: { id: 'pouch10', label: 'Pack of 10 Sachets', weight: '10 × ~8g', servings: '10 servings', note: 'Best for gifting' },
-  pouch100:{ id: 'pouch100',label: '100g Zip Pouch', weight: '100g', servings: '~12 servings', note: 'Most popular' },
+  pouch100: { id: 'pouch100', label: '100g Zip Pouch', weight: '100g', servings: '~12 servings', note: 'Most popular' },
 };
 
 // ── PRODUCTS ───────────────────────────────────────────────
@@ -32,8 +31,8 @@ export const PRODUCTS = [
     description:
       'DigestEase is a carefully crafted digestive wellness powder combining time-honoured Indian herbs. Formulated to gently support your digestive system as part of a balanced diet and healthy lifestyle.',
     prices: {
-      sachet:   15,   // ← Edit: Trial Sachet price
-      pouch10:  99,   // ← Edit: Pack of 10 Sachets price
+      sachet: 15,   // ← Edit: Trial Sachet price
+      pouch10: 99,   // ← Edit: Pack of 10 Sachets price
       pouch100: 129,  // ← Edit: 100g Zip Pouch price
     },
     color: '#2D5A3D',
@@ -66,8 +65,8 @@ export const PRODUCTS = [
     description:
       'FibreFit is a daily dietary fibre mix blended from whole food sources. Designed to help you meet your daily fibre intake conveniently, as part of a balanced diet.',
     prices: {
-      sachet:   15,   // ← Edit
-      pouch10:  99,   // ← Edit
+      sachet: 15,   // ← Edit
+      pouch10: 99,   // ← Edit
       pouch100: 119,  // ← Edit
     },
     color: '#8B6914',
@@ -100,8 +99,8 @@ export const PRODUCTS = [
     description:
       'IronRich is a nutrition mix crafted with ingredients traditionally known for their iron content. Designed to complement your diet, not replace it.',
     prices: {
-      sachet:   15,   // ← Edit
-      pouch10:  109,  // ← Edit
+      sachet: 15,   // ← Edit
+      pouch10: 109,  // ← Edit
       pouch100: 149,  // ← Edit
     },
     color: '#8B3A3A',
@@ -134,8 +133,8 @@ export const PRODUCTS = [
     description:
       'BoneBoost is a nutrition mix crafted with calcium-rich whole food ingredients. Formulated to help you conveniently include more calcium-containing foods in your diet.',
     prices: {
-      sachet:   15,   // ← Edit
-      pouch10:  109,  // ← Edit
+      sachet: 15,   // ← Edit
+      pouch10: 109,  // ← Edit
       pouch100: 139,  // ← Edit
     },
     color: '#5A4A7C',
@@ -233,12 +232,12 @@ export const INGREDIENTS_GALLERY = [
 
 // ── BRAND VALUES ───────────────────────────────────────────
 export const VALUES = [
-  { icon: '🌿', title: 'Rooted in Tradition',    description: 'We draw inspiration from centuries of Indian botanical wisdom.' },
+  { icon: '🌿', title: 'Rooted in Tradition', description: 'We draw inspiration from centuries of Indian botanical wisdom.' },
   { icon: '🔬', title: 'Thoughtfully Formulated', description: 'Every product combines traditional ingredients with contemporary nutritional thinking.' },
-  { icon: '✨', title: 'Clean & Transparent',     description: 'No artificial colours, flavours or unnecessary additives. You deserve to know what you consume.' },
-  { icon: '🇮🇳', title: 'Proudly Indian',          description: 'From the ingredients we source to the brand we are building – NUTRICO is inspired by and made for India.' },
-  { icon: '♻️', title: 'Conscious Packaging',     description: 'We are working towards more sustainable packaging choices, because wellness extends to our planet too.' },
-  { icon: '💚', title: 'Wellness for Everyone',   description: 'Everyday wellness should be accessible, not complicated. Simple ingredients, honest products.' },
+  { icon: '✨', title: 'Clean & Transparent', description: 'No artificial colours, flavours or unnecessary additives. You deserve to know what you consume.' },
+  { icon: '🇮🇳', title: 'Proudly Indian', description: 'From the ingredients we source to the brand we are building – NUTRICO is inspired by and made for India.' },
+  { icon: '♻️', title: 'Conscious Packaging', description: 'We are working towards more sustainable packaging choices, because wellness extends to our planet too.' },
+  { icon: '💚', title: 'Wellness for Everyone', description: 'Everyday wellness should be accessible, not complicated. Simple ingredients, honest products.' },
 ];
 
 // ── RAZORPAY CONFIG (frontend-safe settings only) ─────────

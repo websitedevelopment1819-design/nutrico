@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { VALUES } from '../data/brandData';
+import { VALUES } from '../data/brandData.js';
 import './About.css';
 
 const TIMELINE = [

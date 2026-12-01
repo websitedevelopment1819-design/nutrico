@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ShoppingCart, Eye } from 'lucide-react';
 import { useCart } from '../context/CartContext';
-import { PACKAGING_TYPES } from '../data/brandData';
+import { PACKAGING_TYPES } from '../data/brandData.js';
 import './ProductCard.css';
 
 const PACKAGING_ORDER = ['sachet', 'pouch10', 'pouch100'];

@@ -6,7 +6,6 @@ Changes made:
 - Removed business email/WhatsApp details and contact links from the footer.
 - Removed WhatsApp order buttons from product details, cart, and checkout.
 - Kept the customer phone/email fields in checkout because they are used for delivery/order information.
-- Kept the Instagram link in the footer.
 
 How to use:
 1. Extract this ZIP.

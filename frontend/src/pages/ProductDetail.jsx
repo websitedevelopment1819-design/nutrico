@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { ArrowLeft, ShoppingCart, Check, Minus, Plus } from 'lucide-react';
-import { PRODUCTS, PACKAGING_TYPES } from '../data/brandData';
+import { PRODUCTS, PACKAGING_TYPES } from '../data/brandData.js';
 import { useCart } from '../context/CartContext';
 import './ProductDetail.css';
 

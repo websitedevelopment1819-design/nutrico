@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { ArrowLeft, ShoppingBag, Trash2, Minus, Plus, Check, AlertCircle } from 'lucide-react';
 import { useCart } from '../context/CartContext';
-import { PACKAGING_TYPES, RAZORPAY_CONFIG } from '../data/brandData';
+import { PACKAGING_TYPES, RAZORPAY_CONFIG } from '../data/brandData.js';
 import './Checkout.css';
 
 function pkgLabel(id) {
