@@ -6,6 +6,14 @@ import { PRODUCTS, COMBO_PACK } from '../data/brandData';
 import { useCart } from '../context/CartContext';
 import API_URL from '../services/api';
 import './Shop.css';
+.combo - pack - image {
+  width: 100 %;
+  max - width: 480px;
+  height: 380px;
+  object - fit: contain;
+  display: block;
+  margin: auto;
+}
 
 const FILTERS = ['All', 'Digestive', 'Fibre', 'Iron', 'Calcium'];
 
@@ -14,11 +22,10 @@ export default function Shop() {
   const [backendProducts, setBackendProducts] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
-
-  const { addComboToCart } = useCart();
   const [comboAdded, setComboAdded] = useState(false);
 
-  // Load product list from backend
+  const { addComboToCart } = useCart();
+
   useEffect(() => {
     async function loadProducts() {
       try {
@@ -47,8 +54,6 @@ export default function Shop() {
     loadProducts();
   }, []);
 
-  // Use backend product IDs while preserving
-  // complete product details and prices from brandData.js
   const availableProducts = backendProducts
     .map(serverProduct =>
       PRODUCTS.find(product => product.id === serverProduct.id)
@@ -63,7 +68,6 @@ export default function Shop() {
       )
     );
 
-  // Calculate combo savings
   const comboSachetTotal = COMBO_PACK.productIds.reduce((sum, pid) => {
     const product = PRODUCTS.find(item => item.id === pid);
     return sum + (product ? product.prices.sachet : 0);
@@ -74,10 +78,6 @@ export default function Shop() {
       ? comboSachetTotal - COMBO_PACK.price
       : 0;
 
-  const comboProducts = PRODUCTS.filter(product =>
-    COMBO_PACK.productIds.includes(product.id)
-  );
-
   const handleComboAdd = () => {
     addComboToCart(COMBO_PACK);
     setComboAdded(true);
@@ -86,8 +86,6 @@ export default function Shop() {
 
   return (
     <main className="shop-page">
-
-      {/* Filters */}
       <section className="shop-filters container">
         <h1 className="shop-heading">Our Products</h1>
 
@@ -104,9 +102,7 @@ export default function Shop() {
         </div>
       </section>
 
-      {/* Products Grid */}
       <section className="shop-products container">
-
         {loading && (
           <p className="no-results">Loading NUTRICO products...</p>
         )}
@@ -119,10 +115,7 @@ export default function Shop() {
           <>
             <div className="shop-grid">
               {filtered.map(product => (
-                <ProductCard
-                  key={product.id}
-                  product={product}
-                />
+                <ProductCard key={product.id} product={product} />
               ))}
             </div>
 
@@ -135,7 +128,6 @@ export default function Shop() {
         )}
       </section>
 
-      {/* Combo Pack */}
       <section className="combo-section">
         <div className="container">
           <div className="text-center">
@@ -148,26 +140,11 @@ export default function Shop() {
 
           <div className="combo-feature-card">
             <div className="combo-left">
-              <div className="combo-emoji-grid">
-                {comboProducts.map(product => (
-                  <div
-                    key={product.id}
-                    className="combo-product-chip"
-                  >
-                    <span className="combo-chip-emoji">
-                      {product.emoji}
-                    </span>
-                    <div>
-                      <p className="combo-chip-name">
-                        {product.name}
-                      </p>
-                      <p className="combo-chip-sub">
-                        {product.subtitle}
-                      </p>
-                    </div>
-                  </div>
-                ))}
-              </div>
+              <img
+                src={COMBO_PACK.image}
+                alt="NUTRICO Complete Wellness Pack featuring all four products"
+                className="combo-pack-image"
+              />
             </div>
 
             <div className="combo-right">
@@ -178,9 +155,11 @@ export default function Shop() {
               )}
 
               <h3 className="combo-title">{COMBO_PACK.name}</h3>
+
               <p className="combo-desc">
                 {COMBO_PACK.description}
               </p>
+
               <p className="combo-includes">
                 Includes 1 trial sachet of each product
               </p>
@@ -213,7 +192,6 @@ export default function Shop() {
           </div>
         </div>
       </section>
-
     </main>
   );
 }
